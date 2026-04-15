@@ -1,0 +1,10 @@
+{
+  "realm": "MaryammmPizaRelam",
+  "auth-server-url": "http://localhost:8081/",
+  "ssl-required": "none",
+  "resource": "mi-app",
+  "credentials": {
+    "secret": "kOCxqmAJy06AxPuIsuFQdDCezoBQQp2P"
+  },
+  "confidential-port": 0
+}
